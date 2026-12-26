@@ -52,11 +52,18 @@ The display consists of a chain of NeoPixel RGB LEDs organized across three zone
 - BLUE → Air Pressure
 
 Additional device information is also displayed (e.g., battery state: Blinking Orange = Battery Low; Blinking Green = Charging; Blinking Blue = Fully Charged)
+![Graphic](Resources/graphics_display/1-mode.png)
 
-**Magnitude Display (3-4 LEDs)** - Conveys scalar quantities and magnitudes of vector quantities
+
+**Magnitude Display (4 LEDs)** - Conveys scalar quantities and magnitudes of vector quantities.
+Please read more about the Visualization Modes on the Magnitude Display under the **DisplayTask** section below.
+![Graphic](Resources/graphics_display/2-magnitude.png)
+
 
 **Direction Display (3 LEDs)** - Conveys qualitative Cartesian components (X, Y, Z) for vector quantities
+![Graphic](Resources/graphics_display/3-vector.png)
 - *Note: Direction Display is only available in Binary Display Mode (see Software Architecture section)*
+
 
 ### Sensors
 The Pocket Lab EDU V0 includes the following sensors:
