@@ -5,7 +5,7 @@ The Pocket Lab is the next-generation approach to science education. Designed by
 ![Graphic](Resources/pocket_lab_graphic.png)
 
 ---
-# Contributing
+# Contribute :)
 ### HW
 1. Install KiCad on your platform - https://www.kicad.org/
 2. **Datasheets** is a sub-directory that includes datasheets used for each IC
@@ -19,6 +19,7 @@ The Pocket Lab is the next-generation approach to science education. Designed by
 3. I have only tested development for the ESP32 C6 using **C++** in a **PlatformIO** project inside **VSCode**. The rest of this section will document that setup.
 4. Install VSCode on your platform - https://code.visualstudio.com/
 5. Open VSCode, select **Extensions**, search for **PlatformIO IDE**, and hit **Install**.
+6. WIP
 
 # Hardware Design
 
